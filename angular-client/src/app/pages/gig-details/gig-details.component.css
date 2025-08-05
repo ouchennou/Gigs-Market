@@ -1,0 +1,39 @@
+.gig-details {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.back-button {
+  margin-bottom: 20px;
+}
+
+.gig-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.gig-header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.gig-meta {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.meta-item {
+  margin-bottom: 10px;
+}
+
+.gig-description h3 {
+  margin-top: 0;
+}
+
+.gig-actions {
+  margin-top: 30px;
+  text-align: center;
+}

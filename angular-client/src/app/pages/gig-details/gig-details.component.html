@@ -1,0 +1,49 @@
+<div class="gig-details">
+  <button class="btn btn-secondary back-button" routerLink="/gigs">
+    &larr; Back to Gigs
+  </button>
+  
+  <div *ngIf="error" class="error-message">
+    {{ error }}
+  </div>
+  
+  <div *ngIf="loading" class="loading">
+    <div class="spinner"></div>
+  </div>
+  
+  <div *ngIf="!loading && gig" class="card">
+    <div class="gig-header">
+      <h1>{{ gig.title }}</h1>
+      <span class="badge" [ngClass]="gig.status === 'Open' ? 'badge-primary' : 'badge-success'">
+        {{ gig.status }}
+      </span>
+    </div>
+    
+    <div class="gig-meta">
+      <div class="meta-item">
+        <strong>Location:</strong> {{ gig.location }}
+      </div>
+      <div class="meta-item">
+        <strong>Posted:</strong> {{ gig.createdAt | date:'medium' }}
+      </div>
+      <div class="meta-item">
+        <strong>Help Points:</strong> {{ gig.helpPointsReward }}
+      </div>
+    </div>
+    
+    <div class="gig-description">
+      <h3>Description</h3>
+      <p>{{ gig.description }}</p>
+    </div>
+    
+    <div class="gig-actions">
+      <button 
+        *ngIf="gig.status === 'Open'" 
+        class="btn btn-primary"
+        (click)="completeGig()"
+      >
+        Mark as Completed
+      </button>
+    </div>
+  </div>
+</div>

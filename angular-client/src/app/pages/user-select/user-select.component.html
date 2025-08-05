@@ -1,0 +1,32 @@
+<div class="user-select">
+  <h1>Welcome to Gigs</h1>
+  
+  <div *ngIf="loading" class="loading">
+    <div class="spinner"></div>
+  </div>
+  
+  <div *ngIf="error" class="error-message">
+    {{ error }}
+  </div>
+  
+  <div class="card">
+    <h2>Select Existing User</h2>
+    <div class="form-group">
+      <label for="user-select">Choose a user:</label>
+      <select id="user-select" class="form-control" [(ngModel)]="selectedUserId">
+        <option value="">-- Select User --</option>
+        <option *ngFor="let user of users" [value]="user.id">{{ user.name }}</option>
+      </select>
+    </div>
+    <button class="btn btn-primary" (click)="selectUser()">Continue</button>
+  </div>
+  
+  <div class="card">
+    <h2>Create New User</h2>
+    <div class="form-group">
+      <label for="new-user-name">Your Name:</label>
+      <input type="text" id="new-user-name" class="form-control" [(ngModel)]="newUserName" placeholder="Enter your name">
+    </div>
+    <button class="btn btn-primary" (click)="createUser()">Create Account</button>
+  </div>
+</div>

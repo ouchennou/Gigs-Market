@@ -1,0 +1,7 @@
+namespace GigsMarket.Domain.Enums;
+public enum GigStatus
+{
+    Open,
+    InProgress,
+    Completed
+}

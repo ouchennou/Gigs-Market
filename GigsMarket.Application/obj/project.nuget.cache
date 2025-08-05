@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "tq+mtaYmw1KKVdAb2zgg1U2O6ISOim7aW4gMgcQs2+Tvm1LRcz6cz8M/vp5JPITUtnNAWWbpGv3uXeYlfW0kDQ==",
+  "success": true,
+  "projectFilePath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/GigsMarket.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/youchenn/.nuget/packages/fluentvalidation/11.8.0/fluentvalidation.11.8.0.nupkg.sha512",
+    "/home/youchenn/.nuget/packages/mediatr/12.2.0/mediatr.12.2.0.nupkg.sha512",
+    "/home/youchenn/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/home/youchenn/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,210 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Infrastructure/GigsMarket.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/GigsMarket.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/GigsMarket.Application.csproj",
+        "projectName": "GigsMarket.Application",
+        "projectPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/GigsMarket.Application.csproj",
+        "packagesPath": "/home/youchenn/.nuget/packages/",
+        "outputPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/youchenn/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj": {
+                "projectPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.8.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj",
+        "projectName": "GigsMarket.Domain",
+        "projectPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj",
+        "packagesPath": "/home/youchenn/.nuget/packages/",
+        "outputPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/youchenn/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Infrastructure/GigsMarket.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Infrastructure/GigsMarket.Infrastructure.csproj",
+        "projectName": "GigsMarket.Infrastructure",
+        "projectPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Infrastructure/GigsMarket.Infrastructure.csproj",
+        "packagesPath": "/home/youchenn/.nuget/packages/",
+        "outputPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/youchenn/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/GigsMarket.Application.csproj": {
+                "projectPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Application/GigsMarket.Application.csproj"
+              },
+              "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj": {
+                "projectPath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.118/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

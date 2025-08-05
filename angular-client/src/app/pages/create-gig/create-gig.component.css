@@ -1,0 +1,21 @@
+/* create-gig.component.css */
+.create-gig {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.error-hint {
+  color: #f44336;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+textarea {
+  resize: vertical;
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Qa4IBS+/iZD2vfRiEzKPF+juwNv7xqiXI1qJDOXttZplNr33lpgQiwEbEQ9b/0PuJvTCXcT3Rm4LcD9oaTPFgQ==",
+  "success": true,
+  "projectFilePath": "/home/youchenn/Desktop/Gigs-Market/GigsMarket.Domain/GigsMarket.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/youchenn/.nuget/packages/mediatr/12.2.0/mediatr.12.2.0.nupkg.sha512",
+    "/home/youchenn/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/home/youchenn/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GigsMarket.Domain", "GigsMarket.Domain\GigsMarket.Domain.csproj", "{E73F1654-0D57-406E-88BA-A1D90452B5DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GigsMarket.Application", "GigsMarket.Application\GigsMarket.Application.csproj", "{866A3327-FBA0-4C7F-82ED-221FA2B5B61C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GigsMarket.Infrastructure", "GigsMarket.Infrastructure\GigsMarket.Infrastructure.csproj", "{B8A24D38-48BF-47BF-95C4-78647E6158E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GigsMarket.API", "GigsMarket.API\GigsMarket.API.csproj", "{E82BE34E-E294-4A68-B23B-4BF08D1C1A71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E73F1654-0D57-406E-88BA-A1D90452B5DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E73F1654-0D57-406E-88BA-A1D90452B5DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E73F1654-0D57-406E-88BA-A1D90452B5DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E73F1654-0D57-406E-88BA-A1D90452B5DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{866A3327-FBA0-4C7F-82ED-221FA2B5B61C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{866A3327-FBA0-4C7F-82ED-221FA2B5B61C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{866A3327-FBA0-4C7F-82ED-221FA2B5B61C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{866A3327-FBA0-4C7F-82ED-221FA2B5B61C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8A24D38-48BF-47BF-95C4-78647E6158E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8A24D38-48BF-47BF-95C4-78647E6158E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8A24D38-48BF-47BF-95C4-78647E6158E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8A24D38-48BF-47BF-95C4-78647E6158E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E82BE34E-E294-4A68-B23B-4BF08D1C1A71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E82BE34E-E294-4A68-B23B-4BF08D1C1A71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E82BE34E-E294-4A68-B23B-4BF08D1C1A71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E82BE34E-E294-4A68-B23B-4BF08D1C1A71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

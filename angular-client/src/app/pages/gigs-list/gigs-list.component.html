@@ -1,0 +1,83 @@
+<div class="gigs-list">
+  <h1>Available Gigs</h1>
+  
+  <div *ngIf="error" class="error-message">
+    {{ error }}
+  </div>
+  
+  <div class="filters">
+    <div class="search-box">
+      <input 
+        type="text" 
+        [(ngModel)]="searchTerm" 
+        placeholder="Search Gigs..." 
+        class="form-control"
+      >
+    </div>
+    
+    <div class="status-filter">
+      <label>Status:</label>
+      <select [(ngModel)]="statusFilter" class="form-control">
+        <option value="Open">Open</option>
+        <option value="Completed">Completed</option>
+        <option value="">All</option>
+      </select>
+    </div>
+  </div>
+  
+  <div *ngIf="loading" class="loading">
+    <div class="spinner"></div>
+  </div>
+  
+  <div *ngIf="!loading && filteredGigs.length === 0" class="no-results">
+    <p>No Gigs found.</p>
+    <button class="btn btn-primary" routerLink="/create-gig">Create Gig</button>
+  </div>
+  
+  <div class="gig-cards">
+    <div *ngFor="let gig of filteredGigs" class="card gig-card">
+      <div class="gig-header">
+        <h2>{{ gig.title }}</h2>
+        <span class="badge" [ngClass]="gig.status === 'Open' ? 'badge-primary' : 'badge-success'">
+          {{ gig.status }}
+        </span>
+      </div>
+      
+      <div class="gig-location">
+        <i class="location-icon">📍</i> {{ gig.location }}
+      </div>
+      
+      <div class="gig-date">
+        Posted on {{ gig.createdAt | date:'medium' }}
+      </div>
+      
+      <p class="gig-description">{{ gig.description }}</p>
+      
+      <div class="gig-footer">
+        <div class="reward">
+          <strong>{{ gig.helpPointsReward }} Help Points</strong>
+        </div>
+        
+        <div class="actions">
+          <button class="btn btn-secondary" [routerLink]="['/gigs', gig.id]">
+            View Details
+          </button>
+          
+          <button 
+            *ngIf="gig.status === 'Open'" 
+            class="btn btn-primary"
+            (click)="completeGig(gig.id)"
+          >
+            Complete
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="create-gig-button">
+    <button class="btn btn-primary" routerLink="/create-gig">
+      Create New Gig
+    </button>
+  </div>
+</div>

@@ -1,0 +1,91 @@
+<div class="create-gig">
+  <h1>Create New Gig</h1>
+  
+  <div *ngIf="error" class="error-message">
+    {{ error }}
+  </div>
+  
+  <div class="card">
+    <form [formGroup]="gigForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="title">Gig Title</label>
+        <input 
+          type="text" 
+          id="title" 
+          formControlName="title" 
+          class="form-control" 
+          placeholder="e.g., Help with moving furniture"
+        >
+        <div *ngIf="gigForm.get('title')?.invalid && gigForm.get('title')?.touched" class="error-hint">
+          <span *ngIf="gigForm.get('title')?.errors?.['required']">Title is required</span>
+          <span *ngIf="gigForm.get('title')?.errors?.['minlength']">Title must be at least 3 characters</span>
+          <span *ngIf="gigForm.get('title')?.errors?.['maxlength']">Title must be less than 100 characters</span>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label for="description">Description</label>
+        <textarea 
+          id="description" 
+          formControlName="description" 
+          class="form-control" 
+          rows="5" 
+          placeholder="Provide details about what you need help with..."
+        ></textarea>
+        <div *ngIf="gigForm.get('description')?.invalid && gigForm.get('description')?.touched" class="error-hint">
+          <span *ngIf="gigForm.get('description')?.errors?.['required']">Description is required</span>
+          <span *ngIf="gigForm.get('description')?.errors?.['minlength']">Description must be at least 10 characters</span>
+          <span *ngIf="gigForm.get('description')?.errors?.['maxlength']">Description must be less than 500 characters</span>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label for="location">Location</label>
+        <input 
+          type="text" 
+          id="location" 
+          formControlName="location" 
+          class="form-control" 
+          placeholder="e.g., Downtown, North Side"
+        >
+        <div *ngIf="gigForm.get('location')?.invalid && gigForm.get('location')?.touched" class="error-hint">
+          <span *ngIf="gigForm.get('location')?.errors?.['required']">Location is required</span>
+          <span *ngIf="gigForm.get('location')?.errors?.['minlength']">Location must be at least 2 characters</span>
+          <span *ngIf="gigForm.get('location')?.errors?.['maxlength']">Location must be less than 50 characters</span>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label for="helpPointsReward">Help Points Reward</label>
+        <input 
+          type="number" 
+          id="helpPointsReward" 
+          formControlName="helpPointsReward" 
+          class="form-control"
+          min="1"
+          max="100"
+        >
+        <div *ngIf="gigForm.get('helpPointsReward')?.invalid && gigForm.get('helpPointsReward')?.touched" class="error-hint">
+          <span *ngIf="gigForm.get('helpPointsReward')?.errors?.['required']">Reward is required</span>
+          <span *ngIf="gigForm.get('helpPointsReward')?.errors?.['min']">Reward must be at least 1 point</span>
+          <span *ngIf="gigForm.get('helpPointsReward')?.errors?.['max']">Reward must be at most 100 points</span>
+        </div>
+      </div>
+      
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary" routerLink="/gigs">Cancel</button>
+        <button 
+          type="submit" 
+          class="btn btn-primary" 
+          [disabled]="gigForm.invalid || loading"
+        >
+          {{ loading ? 'Creating...' : 'Create Gig' }}
+        </button>
+      </div>
+    </form>
+    
+    <div *ngIf="loading" class="loading">
+      <div class="spinner"></div>
+    </div>
+  </div>
+</div>
